@@ -66,7 +66,7 @@ jobs:
           raise SystemExit(1 if missing or forbidden else 0)
           PY
       - name: Upload release artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: topomarket-release-artifacts
           path: |
